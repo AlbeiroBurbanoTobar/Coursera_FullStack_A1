@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Tienda Cloud 9 - Coursera Project</title>
+    <!-- Referencia CSS a node_modules (Requisito punto c) -->
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <!-- Archivo CSS propio -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Elemento Jumbotron con el título (Requisito punto c) -->
+    <div class="jumbotron text-center bg-primary text-white">
+        <h1 class="display-4 font-weight-bold">Super Tienda Cloud 9</h1>
+        <p class="lead">Lo mejor en tecnología y hogar, a un clic de distancia.</p>
+    </div>
+
+    <!-- Container principal (Requisito punto d) -->
+    <div class="container my-5">
+
+        <!-- Sección de características: 3 párrafos con títulos (Requisito punto d) -->
+        <div class="mb-5">
+            <h2 class="mb-4">¿Por qué elegirnos?</h2>
+            <div class="mb-4">
+                <h4>Variedad Garantizada</h4>
+                <p>Contamos con el catálogo más amplio del mercado, desde gadgets tecnológicos hasta decoración
+                    exclusiva para tu hogar.</p>
+            </div>
+            <div class="mb-4">
+                <h4>Calidad Certificada</h4>
+                <p>Todos nuestros productos pasan por un riguroso control de calidad para asegurar que recibas solo lo
+                    mejor en cada pedido.</p>
+            </div>
+            <div class="mb-4">
+                <h4>Atención Personalizada</h4>
+                <p>Nuestro equipo de soporte está disponible para resolver cualquier duda que tengas antes, durante y
+                    después de tu compra.</p>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- Listado de Productos con Sistema de Grillas (Requisito punto e/f) -->
+        <!-- La grilla se transforma a Flexbox usando d-flex y justify-content (Requisito punto f) -->
+        <h2 class="text-center my-5">Nuestros Productos Estrella</h2>
+        <div class="row d-flex flex-wrap justify-content-center">
+
+            <!-- Columna responsive: 1 col en XS, 2 en MD, 3 en LG -->
+            <div class="col-sm-12 col-md-6 col-lg-4 d-flex mb-4">
+                <!-- Clase replicable .tarjeta-modulo (Requisito punto i) -->
+                <div class="tarjeta-modulo d-flex flex-column w-100">
+                    <h4>Laptop Ultra</h4>
+                    <p>Potente, ligera y con batería de larga duración. Perfecta para el trabajo remoto.</p>
+                    <button class="btn btn-outline-primary mt-auto">Añadir al Carrito</button>
+                </div>
+            </div>
+
+            <div class="col-sm-12 col-md-6 col-lg-4 d-flex mb-4">
+                <div class="tarjeta-modulo d-flex flex-column w-100">
+                    <h4>Smartphone X</h4>
+                    <p>La mejor cámara del mercado para capturar tus momentos más especiales con nitidez profesional.
+                    </p>
+                    <button class="btn btn-outline-primary mt-auto">Ver Detalles</button>
+                </div>
+            </div>
+
+            <div class="col-sm-12 col-md-6 col-lg-4 d-flex mb-4">
+                <div class="tarjeta-modulo d-flex flex-column w-100">
+                    <h4>Smart TV 4K</h4>
+                    <p>Vive una experiencia cinematográfica desde la comodidad de tu sala con colores vibrantes.</p>
+                    <button class="btn btn-outline-primary mt-auto">Comprar Ahora</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Sección Footer (Requisito punto g/h/j) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Alineación a la IZQUIERDA (Punto j) - Dirección con address (Punto h) -->
+                <div class="col-md-4 text-left mb-3 mb-md-0">
+                    <address class="mb-0">
+                        <strong>Super Tienda Cloud 9</strong><br>
+                        Calle de las Tiendas #10-20<br>
+                        Centro Comercial Cloud, Piso 2
+                    </address>
+                </div>
+                <!-- Alineación al CENTRO (Punto j) - Redes Sociales -->
+                <div class="col-md-4 text-center mb-3 mb-md-0">
+                    <p class="font-weight-bold mb-2">Síguenos</p>
+                    <a href="#" class="btn btn-sm btn-primary">FB</a>
+                    <a href="#" class="btn btn-sm btn-info">TW</a>
+                    <a href="#" class="btn btn-sm btn-danger">IG</a>
+                </div>
+                <!-- Alineación a la DERECHA (Punto j) - Detalles adicionales -->
+                <div class="col-md-4 text-right">
+                    <p class="mb-1">Contacto: hola@cloud9.com</p>
+                    <p class="small text-muted">&copy; 2026 Proyecto Coursera Módulo 1</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Referencias JS a node_modules (Requisito punto c) -->
+    <script src="node_modules/jquery/dist/jquery.min.js"></script>
+    <script src="node_modules/popper.js/dist/umd/popper.min.js"></script>
+    <script src="node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+</body>
+
+</html>
